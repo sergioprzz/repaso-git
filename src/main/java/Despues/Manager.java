@@ -1,4 +1,4 @@
 package Despues;
 
-public class Manager {
+public class Manager extends Employee{
 }

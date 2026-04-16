@@ -1,4 +1,4 @@
 package Despues;
 
-public class QaEngineer {
+public class QaEngineer extends Employee{
 }
